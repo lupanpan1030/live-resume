@@ -1,5 +1,5 @@
 # Live Resume
-
+[![Launch with Diploi](https://diploi.com/launch.svg)](https://diploi.com/launch/lupanpan1030/live-resume)
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/lupanpan1030/live-resume&env=ADMIN_PASSWORD&envDescription=Admin%20password%20for%20in-page%20editing)
 [Use this template](https://github.com/lupanpan1030/live-resume/generate)
 
@@ -26,7 +26,7 @@ Use it when you want a resume site that can be deployed quickly, customized from
 - Local file-system fallback for development
 - Responsive single-page resume layout
 - Downloadable CV link, sitemap, robots, canonical metadata, and Open Graph image
-- One-click Vercel deploy and Docker self-hosting setup
+- One-click Diploi and Vercel deploy options, plus a Docker self-hosting setup
 
 ## Quick Start
 
@@ -165,7 +165,19 @@ src/lib/store.ts            Upstash, Redis, and local content stores
 
 ## Deploy
 
-### Vercel One-Click
+### Option 1: Deploy with Diploi
+
+[![Launch with Diploi](https://diploi.com/launch-big.svg)](https://diploi.com/launch/lupanpan1030/live-resume)
+
+1. Click **Launch with Diploi** to create a new Diploi deployment from this repository.
+2. Add `ADMIN_PASSWORD` in the deployment's environment variables.
+3. Open the deployment URL provided by Diploi.
+
+For persistent production editing, also add either the Upstash REST variables or a standard `REDIS_URL` listed in the [Environment Variables](#environment-variables) section.
+
+For more information, visit [diploi.com](https://diploi.com/).
+
+### Option 2: Deploy with Vercel
 
 Use the button at the top of this README.
 
